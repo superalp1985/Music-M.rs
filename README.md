@@ -89,6 +89,34 @@ Python runtime, all dependencies and the q8 weights ship with the package; nothi
 - **状态栏**：队列、每帧耗时、实时比、解码耗时、欠载、已播帧数。
 - **仓库地址**：标题栏右侧与右侧面板底部各一处，点击打开 <https://github.com/superalp1985/Music-M.rs>。
 
+## 安装配置要求
+
+安装包自带 Python 运行时、全部依赖和 q8 权重，**不需要另装 Python、CUDA 或任何库**，需要的是机器本身：
+
+| 项目 | 最低要求 | 实测机器（本文所有数据都来自这台） |
+| --- | --- | --- |
+| 系统 | Windows 10 / 11，64 位 | Windows 11 家庭版 64 位（Build 26300） |
+| 显卡 | 支持 Vulkan 或 DX12 的独立显卡，显存 ≥ 4 GB | RTX 4070 Laptop 8 GB（走 Vulkan） |
+| 处理器 | 6 核 x86-64，建议支持 AVX2 | i7-14650HX（16 核 24 线程） |
+| 内存 | 8 GB | 32 GB |
+| 硬盘 | 剩余 ≥ 8 GB（权重 3.4 GB + 程序约 0.4 GB + 下载的压缩包 3.6 GB） | — |
+| 声卡 | 任意可用输出设备，支持 16 / 24 / 48 kHz | — |
+| 显卡驱动 | 近期版本 | NVIDIA 610.62 |
+
+实测占用（q8，实时播放中）：
+
+| 资源 | 占用 |
+| --- | --- |
+| 显存 | 约 3.3 GB（模型常驻，播不播放都占） |
+| 服务进程内存 | 工作集约 1.2 GB，私有内存约 3.4 GB |
+| 安装后目录 | 约 3.8 GB（15 个模型文件 3383.6 MB + 程序） |
+
+说明：
+
+- 「最低要求」是按实测机器折算的，**没有在更低配置的机器上实机验证**。配置更低时服务照样能起来，但每帧耗时可能超过 40 ms，表现为掉帧或断续（状态栏的欠载计数上涨），不会崩溃。
+- 集成显卡未测试；按实测折算，q8 transformer 在核显上达不到实时。
+- 权重建议放在 SSD 上：启动时要读 3.4 GB。
+
 ## 快速开始
 
 **一键安装**（Windows 10/11，64 位，NVIDIA 显卡）
@@ -265,6 +293,34 @@ The native client (PySide6 + PortAudio), no browser involved.
 - **Save recording**: write the accompaniment to a WAV file.
 - **Status bar**: queue, time per frame, real-time factor, decode time, underruns, frames played.
 - **Repository address**: shown next to the title and at the bottom of the side panel; clicking it opens <https://github.com/superalp1985/Music-M.rs>.
+
+## System requirements
+
+The package ships the Python runtime, every dependency and the q8 weights, so **there is no Python, CUDA or library to install**. What you need is the machine itself:
+
+| Item | Minimum | Machine we measured on (every number in this README comes from it) |
+| --- | --- | --- |
+| OS | Windows 10 / 11, 64-bit | Windows 11 Home 64-bit (Build 26300) |
+| GPU | Discrete GPU with Vulkan or DX12, ≥ 4 GB VRAM | RTX 4070 Laptop 8 GB (Vulkan) |
+| CPU | 6-core x86-64, AVX2 recommended | i7-14650HX (16 cores, 24 threads) |
+| RAM | 8 GB | 32 GB |
+| Disk | ≥ 8 GB free (3.4 GB weights + about 0.4 GB program + 3.6 GB of downloaded archives) | — |
+| Sound card | Any working output device, 16 / 24 / 48 kHz | — |
+| GPU driver | A recent version | NVIDIA 610.62 |
+
+Measured usage (q8, while playing live):
+
+| Resource | Usage |
+| --- | --- |
+| VRAM | about 3.3 GB (the model stays resident whether or not it is playing) |
+| Server process memory | about 1.2 GB working set, about 3.4 GB private |
+| Installed folder | about 3.8 GB (15 model files, 3383.6 MB, plus the program) |
+
+Notes:
+
+- The "minimum" column is extrapolated from the machine we measured on; it has **not been verified on weaker hardware**. Below that the server still starts, but a frame may take longer than 40 ms, which shows up as dropped or broken audio (the underrun counter in the status bar goes up). It does not crash.
+- Integrated GPUs are untested; by extrapolation the q8 transformer will not reach real time on them.
+- Keep the weights on an SSD: start-up reads 3.4 GB.
 
 ## Quick start
 
