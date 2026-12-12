@@ -24,6 +24,8 @@ Give it a style prompt and your own sound; it answers with accompaniment every 4
 自带 Python 运行时与全部依赖，自带 q8 模型权重，不需要另外安装或下载任何东西。
 Python runtime, all dependencies and the q8 weights ship with the package; nothing else to install or download.
 
+[▶ 实机演示视频（79 秒 · 中英双语字幕）/ Live demo video (79 s · bilingual subtitles)](docs/Music-M-demo.mp4) · [中文 SRT](docs/Music-M-demo.zh.srt) · [English SRT](docs/Music-M-demo.en.srt)
+
 发布说明（中英双语）/ Release notes (bilingual)：[docs/release-notes-v1.0.0.md](docs/release-notes-v1.0.0.md)
 
 </div>
@@ -74,6 +76,12 @@ Python runtime, all dependencies and the q8 weights ship with the package; nothi
 | 风格编码 | MusicCoCa 整个会话只加载一次 | 提示词切换 2.3–2.7 秒 |
 | 抖动测量 | `jitter` 子命令记录 p50 / p95 / p99 / max 与 40 ms 超限 | 用 p99 而不是平均值判断实时性 |
 | 输出规格 | 播放端 16 / 24 / 48 kHz、单声道 / 立体声可调 | 声卡负担可按机器调 |
+
+## 实机演示
+
+[![实机演示：全乐器编曲输入、五种风格实时切换、中英双语字幕](docs/demo-poster.jpg)](docs/Music-M-demo.mp4)
+
+79 秒，1920×1080，画面与实际操作逐段对应：选文件 → START → 每 40 毫秒一帧 → 依次切换 04 电影感 / 03 摇滚 / 05 波萨诺瓦 / 08 超常态 / 12 霓虹季风 → 角色全开 → 演奏中调风格强度与音量 → STOP。音频是客户端真实输出的伴奏，带渐入渐出。字幕外挂：[中文](docs/Music-M-demo.zh.srt) · [English](docs/Music-M-demo.en.srt)。
 
 ## 界面
 
@@ -279,6 +287,12 @@ Upstream is a Rust rewrite of Google's Magenta RealTime 3. Its author states in 
 | Style encoding | MusicCoCa is loaded once per session | prompt switch in 2.3–2.7 s |
 | Jitter measurement | The `jitter` subcommand records p50 / p95 / p99 / max and 40 ms overruns | real-time judged by p99, not by the mean |
 | Output format | 16 / 24 / 48 kHz, mono / stereo on the playback side | sound card load tuned to the machine |
+
+## Live demo
+
+[![Live demo: full-arrangement input, five styles switched in real time, bilingual subtitles](docs/demo-poster.jpg)](docs/Music-M-demo.mp4)
+
+79 s, 1920×1080. The screen matches the actions step by step: pick a file → START → one frame every 40 ms → switch through 04 Cinematic / 03 Rock / 05 Bossa nova / 08 Hyper-normal / 12 Neon monsoon → all roles on → tweak style strength and volume while playing → STOP. The audio is the client's real accompaniment output, with fade-in and fade-out. Separate subtitles: [中文](docs/Music-M-demo.zh.srt) · [English](docs/Music-M-demo.en.srt).
 
 ## The interface
 

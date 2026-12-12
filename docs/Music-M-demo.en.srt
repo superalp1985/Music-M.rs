@@ -1,0 +1,44 @@
+1
+00:00:04,000 --> 00:00:07,000
+The native client: pick an audio file, write a prompt, choose roles
+
+2
+00:00:07,000 --> 00:00:13,000
+Press START: the status bar shows ms per frame, real-time factor and underruns
+
+3
+00:00:13,000 --> 00:00:17,000
+Input: a model-generated full arrangement — piano, strings, drums, guitar and bass, no vocals
+
+4
+00:00:17,000 --> 00:00:27,000
+Style 1: 04 Cinematic
+
+5
+00:00:27,000 --> 00:00:37,000
+Style 2: 03 Rock
+
+6
+00:00:37,000 --> 00:00:47,000
+Style 3: 05 Bossa nova
+
+7
+00:00:47,000 --> 00:00:57,000
+Style 4: 08 Hyper-normal
+
+8
+00:00:57,000 --> 00:01:03,000
+Style 5: 12 Neon monsoon
+
+9
+00:01:03,000 --> 00:01:07,000
+Roles: drums + bass + other, all instruments stay in
+
+10
+00:01:07,000 --> 00:01:11,000
+Tweak while playing: style strength 2.0, volume 120%
+
+11
+00:01:11,000 --> 00:01:13,000
+Press STOP: stop and release the model
+
