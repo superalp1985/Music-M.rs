@@ -107,8 +107,8 @@ Python runtime, all dependencies and the q8 weights ship with the package; nothi
 
 | 资源 | 占用 |
 | --- | --- |
-| 显存 | 约 3.3 GB（模型常驻，播不播放都占） |
-| 服务进程内存 | 工作集约 1.2 GB，私有内存约 3.4 GB |
+| 显存 | 约 2.5 GB（模型常驻，播不播放都占；实测服务运行时 3642 MiB、关闭后 1066 MiB） |
+| 服务进程内存 | 实时播放中工作集约 1.2 GB，私有内存约 3.4 GB |
 | 安装后目录 | 约 3.8 GB（15 个模型文件 3383.6 MB + 程序） |
 
 说明：
@@ -312,8 +312,8 @@ Measured usage (q8, while playing live):
 
 | Resource | Usage |
 | --- | --- |
-| VRAM | about 3.3 GB (the model stays resident whether or not it is playing) |
-| Server process memory | about 1.2 GB working set, about 3.4 GB private |
+| VRAM | about 2.5 GB (the model stays resident whether or not it is playing; measured 3642 MiB with the server up, 1066 MiB after it was closed) |
+| Server process memory | about 1.2 GB working set and 3.4 GB private while playing live |
 | Installed folder | about 3.8 GB (15 model files, 3383.6 MB, plus the program) |
 
 Notes:
