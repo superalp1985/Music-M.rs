@@ -87,6 +87,11 @@ QSlider::groove:horizontal {{ height:4px; background:{PANEL}; border-radius:2px;
 QSlider::sub-page:horizontal {{ background:{ORANGE}; border-radius:2px; }}
 QSlider::handle:horizontal {{ background:{FG}; width:10px; margin:-4px 0; border-radius:5px; }}
 QCheckBox, QRadioButton {{ spacing:5px; }}
+QRadioButton {{ padding:3px 6px; }}
+QRadioButton::indicator {{ width:14px; height:14px; border:2px solid {DIM};
+                           border-radius:8px; background:{PANEL}; }}
+QRadioButton::indicator:checked {{ border-color:{ORANGE}; background:{ORANGE}; }}
+QRadioButton:checked {{ color:{ORANGE}; font-weight:600; }}
 """
 
 
@@ -521,6 +526,7 @@ class Win(QMainWindow):
         self.rec = []
         self.playing = True
         self.status = "播放中"
+        self.btn.setText("■ STOP")
         ws.send(json.dumps({"type": "start"}))
         if use_mic:
             self._start_mic()

@@ -15,7 +15,7 @@ Give it a style prompt and your own sound; it answers with accompaniment every 4
 [![我们的代码 / Our code: MIT](https://img.shields.io/badge/our%20code-MIT-green)](LICENSE-MIT)
 [![上游 / Upstream: Apache-2.0](https://img.shields.io/badge/upstream-Apache--2.0-blue)](LICENSE)
 [![Rust 2024](https://img.shields.io/badge/rust-2024-black)](Cargo.toml)
-[![Release](https://img.shields.io/badge/release-v1.0.0-brightgreen)](https://github.com/superalp1985/Music-M.rs/releases)
+[![Release](https://img.shields.io/badge/release-v1.0.1-brightgreen)](https://github.com/superalp1985/Music-M.rs/releases)
 
 **仓库 / Repository：<https://github.com/superalp1985/Music-M.rs>**
 
@@ -26,7 +26,7 @@ Python runtime, all dependencies and the q8 weights ship with the package; nothi
 
 [▶ 实机演示视频（79 秒 · 中英双语字幕）/ Live demo video (79 s · bilingual subtitles)](docs/Music-M-demo.mp4) · [中文 SRT](docs/Music-M-demo.zh.srt) · [English SRT](docs/Music-M-demo.en.srt)
 
-发布说明（中英双语）/ Release notes (bilingual)：[docs/release-notes-v1.0.0.md](docs/release-notes-v1.0.0.md)
+发布说明（中英双语）/ Release notes (bilingual)：[docs/release-notes-v1.0.1.md](docs/release-notes-v1.0.1.md)
 
 </div>
 
