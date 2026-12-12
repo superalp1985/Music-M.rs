@@ -24,6 +24,8 @@ Give it a style prompt and your own sound; it answers with accompaniment every 4
 自带 Python 运行时与全部依赖，自带 q8 模型权重，不需要另外安装或下载任何东西。
 Python runtime, all dependencies and the q8 weights ship with the package; nothing else to install or download.
 
+发布说明（中英双语）/ Release notes (bilingual)：[docs/release-notes-v1.0.0.md](docs/release-notes-v1.0.0.md)
+
 </div>
 
 ---
